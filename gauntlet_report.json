@@ -1,0 +1,45 @@
+{
+  "gauntlet_root": "/home/ghrammr/dev/gauntlet",
+  "provenance": {
+    "exfiltration_ratio_pct": 0.0,
+    "total_egress_bytes_sent": 0,
+    "total_source_bytes_processed": 5966311159,
+    "zero_upload_verified": true
+  },
+  "repositories": [
+    {
+      "antipatterns_found": 1904,
+      "critical_threat_bounty_usd": 12000,
+      "critical_threats_count": 80,
+      "dead_symbols_added": 1562,
+      "highest_pr": 504929,
+      "highest_score": 1290,
+      "pr_count": 995,
+      "reclaimed_hours": 0.8,
+      "reclaimed_minutes": 48.0,
+      "repo_name": "nixpkgs",
+      "structural_slop_count": 3,
+      "total_actionable_intercepts": 87,
+      "total_ci_energy_saved_kwh": 8.7,
+      "total_economic_impact_usd": 12140,
+      "total_slop_score": 62245,
+      "zombie_dep_prs": 79
+    }
+  ],
+  "schema_version": "8.8.1",
+  "total_antipatterns": 1904,
+  "total_prs": 995,
+  "total_repos": 1,
+  "total_slop_score": 62245,
+  "workslop": {
+    "actionable_intercepts": 87,
+    "critical_threat_bounty_usd": 12000,
+    "critical_threats_count": 80,
+    "necrotic_count": 4,
+    "structural_slop_count": 3,
+    "total_ci_energy_saved_kwh": 8.7,
+    "total_economic_impact_usd": 12140,
+    "total_reclaimed_hours": 0.8,
+    "total_reclaimed_minutes": 48.0
+  }
+}
